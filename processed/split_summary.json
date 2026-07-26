@@ -1,0 +1,42 @@
+{
+  "input_file": "mental-state-cleaned.csv",
+  "random_seed": 42,
+  "test_size": 0.2,
+  "total_shape": [
+    2364,
+    989
+  ],
+  "X_train_shape": [
+    1891,
+    988
+  ],
+  "X_test_shape": [
+    473,
+    988
+  ],
+  "y_train_shape": [
+    1891,
+    1
+  ],
+  "y_test_shape": [
+    473,
+    1
+  ],
+  "train_label_counts": {
+    "0": 655,
+    "1": 664,
+    "2": 572
+  },
+  "test_label_counts": {
+    "0": 164,
+    "1": 166,
+    "2": 143
+  },
+  "outputs": [
+    "processed/X_train_scaled.csv",
+    "processed/X_test_scaled.csv",
+    "processed/y_train.csv",
+    "processed/y_test.csv",
+    "processed/standard_scaler.json"
+  ]
+}
